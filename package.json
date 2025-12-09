@@ -1,0 +1,14 @@
+{
+  "name": "photo-mailbox-server",
+  "version": "1.0.0",
+  "description": "Server to receive and save photo data.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  }
+}
